@@ -2,6 +2,10 @@
 
 > 一个功能强大的 Model Context Protocol (MCP) 服务器，为 Cursor IDE 提供智能网页文档抓取和对话记忆管理功能。
 
+<a href="https://glama.ai/mcp/servers/@lijianye521/link-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@lijianye521/link-mcp/badge" alt="Link MCP server" />
+</a>
+
 ## ✨ 核心功能
 
 ### 🔗 智能文档获取
